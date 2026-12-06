@@ -12,6 +12,7 @@ import { satteriAdmonitionsPlugin } from "./src/plugins/admonitions";
 import { satteriGithubCardPlugin } from "./src/plugins/github-cards";
 import {
 	satteriAutolinkHeadingsPlugin,
+	satteriEmojiPlugin,
 	satteriExternalLinksPlugin,
 	satteriFootnoteLabelPlugin,
 	satteriReadingTimePlugin,
@@ -81,6 +82,7 @@ export default defineConfig({
 				satteriGithubCardPlugin(),
 				satteriAdmonitionsPlugin(),
 				satteriWikiLinksPlugin(),
+				satteriEmojiPlugin(),
 			],
 			hastPlugins: [
 				satteriHeadingIdsPlugin(),

@@ -1,5 +1,6 @@
 import type { Image, Nodes, Parents } from "mdast";
 import { toString as mdastToString } from "mdast-util-to-string";
+import { emojify } from "node-emoji";
 import getReadingTime from "reading-time";
 import type { HastPluginDefinition, MdastPluginDefinition } from "satteri";
 
@@ -49,6 +50,19 @@ export function satteriReadingTimePlugin(): () => MdastPluginDefinition {
 				ctx.data.astro!.frontmatter.readingTime = readingTime.text;
 			},
 		};
+	};
+}
+
+/** Turn GitHub-style shortcodes like :wink: into emoji (same behaviour as remark-emoji). Code spans/blocks are left alone. */
+export function satteriEmojiPlugin(): MdastPluginDefinition {
+	return {
+		name: "weisgarden-emoji",
+		text(node, ctx) {
+			if (!node.value.includes(":")) return;
+			const value = emojify(node.value);
+			if (value === node.value) return;
+			ctx.replaceNode(node, { type: "text", value });
+		},
 	};
 }
 
