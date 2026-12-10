@@ -15,14 +15,14 @@
 		"format": "prettier -w . --cache"
 	},
 	"dependencies": {
-		"@astrojs/markdown-satteri": "^0.4.10",
+		"@astrojs/markdown-satteri": "^0.5.0",
 		"@astrojs/mdx": "^8.1.6",
 		"@astrojs/rss": "4.0.20",
 		"@astrojs/sitemap": "3.7.7",
 		"@openpanel/astro": "^1.4.1",
 		"@pagefind/component-ui": "^1.5.2",
 		"@tailwindcss/vite": "4.3.5",
-		"astro": "7.4.14",
+		"astro": "7.5.0",
 		"astro-expressive-code": "^0.44.2",
 		"astro-icon": "^1.2.0",
 		"astro-robots-txt": "^1.0.0",
