@@ -9,4 +9,4 @@ publishDate: "2026-12-06T11:23:00Z"
 My collection of web development notes.
 
 ## Index of Notes
-- [Web Development Notes Home](index.md)
+- [[notes/web-development|Web Development Notes Home]]

@@ -21,7 +21,7 @@ If you haven't ever picked up any of these free software design and development 
 
 ## Index of Contents
 
-I. **[Software Design By Example and AOSA Org Books](/src/content/notes/seedlings/gc-software-design-and-dev-process.md/sdbxe-aosa-500_lines_or_less.md)**
+I. **[[seedlings/sdbxe-aosa-500_lines_or_less|Software Design By Example and AOSA Org Books]]**
 
   a. *[Software Design by Example in JavaScript](https://third-bit.com/sdxjs/)*
   b. *[Software Design by Example in Python](https://third-bit.com/sdxpy/)*

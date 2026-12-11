@@ -9,4 +9,4 @@ publishDate: "2026-11-27T11:23:00Z"
 My collection of entrepreneurship notes.
 
 ## Index of Notes
-- [Entrepreneurship Notes Home](index.md)
+- [[notes/entrepreneurship|Entrepreneurship Notes Home]]

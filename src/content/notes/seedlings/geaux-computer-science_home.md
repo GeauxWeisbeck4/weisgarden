@@ -10,9 +10,9 @@ status: ["seedling", "draft"]
 
 ## Index of Contents
 
-- ### [Geaux Computer Science Home Page](/src/content/notes/seedlings/geaux-computer-science/index.md)
+- ### [[seedlings/geaux-computer-science_home|Geaux Computer Science Home Page]]
 
-  1. **[Geaux Computer Science: Geaux Code's Guide to Computer Science, Volume One](/src/content/notes/seedlings/geaux-computer-science/geaux-computer-science_vol-one.md)**
+  1. **[[seedlings/geaux-computer-science_vol-one|Geaux Computer Science: Geaux Code's Guide to Computer Science, Volume One]]**
 
 ## Updates
 
@@ -23,4 +23,4 @@ status: ["seedling", "draft"]
 
 ## Outline
 
-*I. [Geaux Computer Science - Voume One](/src/content/notes/seedlings/geaux-computer-science/geaux-computer-science_vol-one.md)*
+*I. [[seedlings/geaux-computer-science_vol-one|Geaux Computer Science - Voume One]]*

@@ -9,4 +9,4 @@ publishDate: "2026-11-27T11:23:00Z"
 My collection of architectural decision records.
 
 ## Index of Notes
-- [Architectural Decision Records Home](index.md)
+- [[notes/adr|Architectural Decision Records Home]]

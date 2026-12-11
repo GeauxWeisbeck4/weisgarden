@@ -158,7 +158,7 @@ export const projects: Project[] = [
 		language: "JavaScript",
 		stars: 0,
 		url: "https://github.com/GeauxWeisbeck4/productengagementsprint-section4",
-		homepage: "geauxengagingproducts.vercel.app",
+		homepage: "https://geauxengagingproducts.vercel.app",
 	},
 	{
 		name: "andrewweisbeck-portfolio",
