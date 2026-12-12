@@ -192,14 +192,19 @@ export function getConnections(key: string, entries: GardenEntry[], links: Garde
 
 /** Rough plain-text excerpt of a markdown body, for hover previews */
 export function getExcerpt(body: string, maxLength = 280) {
-	const text = stripCode(body)
+	let text = stripCode(body)
 		.replace(/^import\s.*$/gm, "") // mdx imports
 		.replace(/^#{1,6}\s+.*$/gm, "") // headings
 		.replace(/!\[[^\]]*\]\([^)]*\)/g, "") // images
 		.replace(/\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/g, (_, t, l) => l ?? t) // wiki links
 		.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1") // links
-		.replace(/^:{2,}.*$/gm, "") // directives
-		.replace(/<[^>]+>/g, "") // html
+		.replace(/^:{2,}.*$/gm, ""); // directives
+	let previous;
+	do {
+		previous = text;
+		text = text.replace(/<[^>]+>/g, "");
+	} while (text !== previous);
+	text = text
 		.replace(/[*_~>|]+/g, "")
 		.replace(/^\s*([-+]|\d+\.)\s+/gm, "")
 		.replace(/\s+/g, " ")
