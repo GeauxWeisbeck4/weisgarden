@@ -21,6 +21,21 @@ Starting a new project and decided on my favorite Astro template that mirrors my
 - [ ] Support me section to help make some money from supporters
 - [ ] Links section for sharing resources and cool stuff
 
+## Testing
+
+Tests live in `test/` and run with [Vitest](https://vitest.dev). They're split into three projects:
+
+| Command             | What it checks                                                                                          |
+| ------------------- | ------------------------------------------------------------------------------------------------------- |
+| `pnpm test`         | Unit tests for `src/` (utils, data layer, markdown plugins, endpoints, config). Fast, no build needed.  |
+| `pnpm test:content` | The real files in `src/content`: frontmatter, broken `[[wiki-links]]`, links to source paths that 404.  |
+| `pnpm test:build`   | Builds the site, then checks `dist/`: key pages, page metadata, internal links, feeds, og-images.       |
+| `pnpm test:watch`   | Unit tests in watch mode.                                                                               |
+| `pnpm coverage`     | Unit tests with a coverage report in `coverage/`.                                                       |
+
+Astro's virtual modules (`astro:content`, `astro:env/server`, `astro:config/server`) are replaced by
+stand-ins in `test/mocks/`, and `test/fixtures/entries.ts` builds note/post/journal entries for tests.
+
 ## More to come soon
 
 Stay tuned!

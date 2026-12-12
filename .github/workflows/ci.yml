@@ -40,3 +40,59 @@ jobs:
         # ensure build works
       - name: Run Astro build
         run: pnpm build
+
+  test:
+    name: Unit and content tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+          run_install: false
+
+      - name: Setup node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install
+
+      - name: Unit tests with coverage
+        run: pnpm coverage
+
+      - name: Content checks (frontmatter, wiki-links, broken source links)
+        run: pnpm test:content
+
+  build-smoke:
+    name: Built site smoke tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+          run_install: false
+
+      - name: Setup node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install
+
+        # builds the site (with pagefind) and checks dist/: pages, metadata, internal links, feeds
+      - name: Build and test output
+        run: pnpm test:build

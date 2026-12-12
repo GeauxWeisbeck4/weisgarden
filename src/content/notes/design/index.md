@@ -16,4 +16,4 @@ You will find design notes on various topics such as:
 - Design Rules & Basics etc.
 
 # Index of Contents
-- [Design Notes Home](index.md)
+- [[notes/design|Design Notes Home]]

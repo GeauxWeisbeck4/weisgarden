@@ -9,4 +9,4 @@ publishDate: "2026-12-05T11:23:00Z"
 My collection of marketing notes.
 
 ## Index of Notes
-- [Marketing Notes Home](index.md)
+- [[notes/marketing|Marketing Notes Home]]

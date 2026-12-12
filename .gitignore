@@ -31,3 +31,6 @@ pnpm-debug.log*
 /.idea
 /.codebuddy
 qodana.yaml
+
+# test coverage
+coverage/

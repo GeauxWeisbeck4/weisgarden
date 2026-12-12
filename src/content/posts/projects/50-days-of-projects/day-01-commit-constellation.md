@@ -9,7 +9,7 @@ pinned: true
 
 ## Day One Project - Commit Constellation
 
-For the very first project of my [50-days-of-projects](index.md) series that I am doing, I will be planning, designing, developing, testing, and then deploying a Commit Constellation application. A Commit constellation is a tool that maps Github repos, users, and shared dependencies as an interactive force graph.
+For the very first project of my [[posts/projects/50-days-of-projects|50-days-of-projects]] series that I am doing, I will be planning, designing, developing, testing, and then deploying a Commit Constellation application. A Commit constellation is a tool that maps Github repos, users, and shared dependencies as an interactive force graph.
 
 Sounds like a pretty useful and interesting idea that Claude AI helped me generate and setup. I am going to go ahead and just jump right into this with an over view of the project, steps I took, important Architecture Design Record decisions that were logged, and my full project retrospective.
 
@@ -17,7 +17,7 @@ Sounds like a pretty useful and interesting idea that Claude AI helped me genera
 
 All of my projects are going to follow a standardized work flow so I can get in the habit of doing things the way they are done in the real world. The first step I took before anything else is to set up the [project repository template](https://github.com/geauxweisbeck4/day-NN-project-slug), which is worth pulling up and taking a look at. [^1]
 
-1. Setup a template: [day-nn-project-slug](day-nn-project-slug.md) to standardize the process for setting up a project
+1. Setup a template: [day-nn-project-slug](https://github.com/geauxweisbeck4/day-NN-project-slug) to standardize the process for setting up a project
 2. Setup story cards in Asana and GitHub projects so I could plan how to tackle project.
 3. Worked with Claude on any questions I had during setup
 
