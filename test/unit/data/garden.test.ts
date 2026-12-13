@@ -221,4 +221,8 @@ describe("getExcerpt", () => {
 		expect(garden.getExcerpt("Just a line.")).toBe("Just a line.");
 		expect(garden.getExcerpt("")).toBe("");
 	});
+
+	it("does not reintroduce script-like HTML in excerpts", () => {
+		expect(garden.getExcerpt("<scr<script>ipt>alert(123)</script>")).not.toContain("<script");
+	});
 });
