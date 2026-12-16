@@ -39,7 +39,7 @@
 		"mdast-util-to-markdown": "^2.2.5",
 		"mdast-util-to-string": "^4.0.0",
 		"node-emoji": "^2.2.0",
-		"satori": "0.64.3",
+		"satori": "0.65.0",
 		"satori-html": "^0.3.2",
 		"satteri": "^0.11.0",
 		"sharp": "^0.35.6",
