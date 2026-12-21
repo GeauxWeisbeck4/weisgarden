@@ -41,7 +41,7 @@
 		"node-emoji": "^2.2.0",
 		"satori": "0.67.1",
 		"satori-html": "^0.3.2",
-		"satteri": "^0.11.0",
+		"satteri": "^0.12.0",
 		"sharp": "^0.35.6",
 		"tailwindcss": "^4.3.3"
 	},
